@@ -31,7 +31,7 @@ export default function Sidebar({ activeTopic, setActiveTopic, topicMap }) {
           letterSpacing: 3,
           textTransform: "uppercase",
           marginBottom: 6
-        }}>Web Tech Lab</p>
+        }}>Full Stack Web Dev Lab</p>
         <p style={{
           fontFamily: "'JetBrains Mono', monospace",
           fontSize: 11,
@@ -101,17 +101,29 @@ export default function Sidebar({ activeTopic, setActiveTopic, topicMap }) {
       </nav>
 
       {/* Footer */}
-      <div style={{
-        padding: "16px 20px",
-        borderTop: "1px solid var(--border)"
-      }}>
-        <p style={{
-          fontFamily: "'JetBrains Mono', monospace",
-          fontSize: 10,
-          color: "var(--text-muted)",
-          lineHeight: 1.6
-        }}>B.Tech CSE<br />Semester VI</p>
-      </div>
+     <div
+  style={{
+    padding: "16px 20px",
+    borderTop: "1px solid var(--border)"
+  }}
+>
+  <p
+    style={{
+      fontFamily: "'JetBrains Mono', monospace",
+      fontSize: 10,
+      color: "var(--text-muted)",
+      lineHeight: 1.6
+    }}
+  >
+    Akshay Khugshal
+    <br />
+    Roll No. 16
+    <br />
+    Sec DS1
+    <br />
+    B.Tech CSE Sem VI
+  </p>
+</div>
     </aside>
   );
 }
